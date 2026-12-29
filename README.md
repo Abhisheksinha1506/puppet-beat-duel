@@ -8,6 +8,9 @@ Four-arrow rhythm duel between felt puppets on a neon stage, with two fast songs
 
 **Play it:** https://puppet-beat-duel.vercel.app
 
+
+![puppet-beat-duel Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Real charts, not approximations** — `charts.js` is generated
